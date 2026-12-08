@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>NewPackage</id> <!-- must match the nuspec name -->
+    <version>0.1.0</version>
+    <title>Custom Package</title>
+    <authors>Authors Company Name</authors>
+    <projectUrl>Url to your project</projectUrl> 
+    <copyright>(c) Author for Copyright</copyright>
+    <licenseUrl>Url to your license</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+
+<!-- Optionally place your release notes in a markdown file   -->
+    <readme>tools\README.md</readme>
+    
+	<!-- For workloads define properties using the following tags:   -->
+  <!-- Workload - for packages that shall be listed in the workload view-->
+  <!-- VariantXAE - for workloads that represent engineering components-->
+  <!-- VariantXAR - for workloads that represent runtime components-->
+  <!-- CategoryOther - workload is listed in the category "Other"-->
+    <tags>Workload VariantXAE CategoryOther</tags>
+
+    <description>Description text for package</description>
+	
+	<!-- Specifying dependencies and version ranges? https://docs.nuget.org/create/versioning#specifying-version-ranges-in-.nuspec-files -->
+	  <dependencies>
+		<!--<dependency id="PackageID" version="1.0.0" />-->
+    </dependencies>
+  </metadata>
+  <files>
+  <!--  <file src="icon.png" target="icon.png" /> -->
+	  <file src="tools\**" target="tools" />
+	  <file src="YOURCODE.txt" target="tools\YOURCODE.txt"/>
+  </files>
+</package>
